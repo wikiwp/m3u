@@ -1,5 +1,5 @@
 
-TVPlayer Logo
+TVPlayer Logo https://www.tvplayer.me
 Live
 💬 WhatsApp 24/7
 • beIN SPORTS • Netflix • SSC • DAZN • ESPN+ • Shahid VIP • Disney+ • Amazon Prime Video • OSN+ • MBC • National Geographic • FOX • Sky • Hulu • MTV • HBO MAX • ART • CANAL+
